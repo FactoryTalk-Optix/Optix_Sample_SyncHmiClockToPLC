@@ -1,0 +1,32 @@
+Name: 'Program:MainProgram'
+Type: FolderType
+Children:
+- Name: DateTimeController
+  Id: g=5fd4ba758760d527dbcadd615a37957a
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  ValueRank: OneDimension
+  ArrayDimensions: [7]
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:MainProgram.DateTimeController"
+- Name: SetDateTimePLC
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:MainProgram.SetDateTimePLC"
+- Name: DateTimeToPLC
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  ValueRank: OneDimension
+  ArrayDimensions: [7]
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:MainProgram.DateTimeToPLC"
